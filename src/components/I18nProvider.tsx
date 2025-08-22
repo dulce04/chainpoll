@@ -42,7 +42,10 @@ const resources = {
       blockchainDescriptionInfo: '이 투표는 블록체인에 기록되어 투명하고 안전하게 관리됩니다.',
       cancel: '취소',
       creating: '생성 중...',
-      createPoll: '투표 생성'
+      createPoll: '투표 생성',
+      // Language translations
+      korean: '한국어',
+      english: 'English'
     }
   },
   en: {
@@ -74,15 +77,18 @@ const resources = {
       pollQuestion: 'Poll Question',
       pollQuestionPlaceholder: 'What would you like to vote on?',
       pollOptions: 'Poll Options',
-      pollOptionsDescription: 'Poll Options * (Min {{min}}, Max {{max}})',
+      pollOptionsDescription: 'Poll options * (minimum {{min}}, maximum {{max}})',
       optionPlaceholder: 'Option {{number}}',
       addOption: 'Add Option',
       removeOption: 'Remove Option',
       blockchainVotingInfo: 'Blockchain Voting',
-      blockchainDescriptionInfo: 'This poll will be recorded on the blockchain for transparent and secure management.',
+      blockchainDescriptionInfo: 'This poll is recorded on the blockchain and managed transparently and securely.',
       cancel: 'Cancel',
       creating: 'Creating...',
-      createPoll: 'Create Poll'
+      createPoll: 'Create Poll',
+      // Language translations
+      korean: 'Korean',
+      english: 'English'
     }
   }
 }

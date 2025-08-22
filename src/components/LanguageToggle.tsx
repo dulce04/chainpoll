@@ -3,7 +3,7 @@
 import { useTranslation } from 'react-i18next'
 
 export function LanguageToggle() {
-  const { i18n } = useTranslation()
+  const { i18n, t } = useTranslation()
 
   const toggleLanguage = () => {
     const newLang = i18n.language === 'ko' ? 'en' : 'ko'
@@ -21,7 +21,7 @@ export function LanguageToggle() {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
         </svg>
         <span className="font-medium">
-          {i18n.language === 'ko' ? 'English' : '한국어'}
+          {i18n.language === 'ko' ? t('english') : t('korean')}
         </span>
       </div>
     </button>

@@ -129,7 +129,7 @@ export const PollCard = React.memo(({ poll, user, onVote }: PollCardProps) => {
                     {showResults && (
                       <div className="mt-3">
                         <div className="flex items-center justify-between text-sm text-gray-600 mb-2">
-                          <span>{option.votes}{t('votes')}</span>
+                          <span>{option.votes}표</span>
                           <span>{percentage}%</span>
                         </div>
                         <div className="w-full bg-gray-200 rounded-full h-2">
@@ -157,7 +157,7 @@ export const PollCard = React.memo(({ poll, user, onVote }: PollCardProps) => {
                 {userVote > 0 && (
                   <div className="absolute top-2 right-2">
                     <div className="bg-green-500 text-white text-xs px-2 py-1 rounded-full font-medium">
-                      {t('myChoice')}
+                      내 선택
                     </div>
                   </div>
                 )}
@@ -177,14 +177,14 @@ export const PollCard = React.memo(({ poll, user, onVote }: PollCardProps) => {
               {isVoting ? (
                 <div className="flex items-center justify-center space-x-2">
                   <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>
-                  <span>{t('voting')}</span>
+                  <span>투표 중...</span>
                 </div>
               ) : (
                 <div className="flex items-center justify-center space-x-2">
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
-                  <span>{t('vote')}</span>
+                  <span>투표하기</span>
                 </div>
               )}
             </button>
@@ -193,7 +193,7 @@ export const PollCard = React.memo(({ poll, user, onVote }: PollCardProps) => {
               onClick={toggleResults}
               className="btn-secondary flex-1 cursor-pointer"
             >
-              {showResults ? t('hideResults') : t('viewResults')}
+              {showResults ? '결과 숨기기' : '결과 보기'}
             </button>
           )}
         </div>
